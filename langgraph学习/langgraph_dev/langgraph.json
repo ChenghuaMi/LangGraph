@@ -1,0 +1,7 @@
+{
+  "graphs": {
+    "demo_graph": "./graph.py:graph"
+  },
+  "dependencies": ["."],
+  "env": ".env"
+}
